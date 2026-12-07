@@ -1,0 +1,16 @@
+ALEX CANDIDATE
+Junior Software Developer
+
+SUMMARY
+Entry-level developer interested in backend engineering and data products.
+
+SKILLS
+Python, SQL, FastAPI, REST API, Git, pandas, Docker, communication, problem solving.
+
+PROJECTS
+Built a FastAPI task management API with SQL storage and automated tests.
+Created a Python data analysis project using pandas to clean and summarize datasets.
+Containerized a demo service with Docker.
+
+EDUCATION
+BSc Computer Science

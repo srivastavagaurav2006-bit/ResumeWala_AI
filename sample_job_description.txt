@@ -1,0 +1,12 @@
+Junior Python Developer
+
+Responsibilities:
+- Build and maintain Python applications and REST APIs.
+- Work with SQL databases and data analysis.
+- Collaborate with developers using Git and Agile practices.
+- Write tests and troubleshoot software issues.
+
+Required skills:
+Python, SQL, FastAPI, REST API, Git, problem solving, communication.
+Preferred:
+Docker, AWS, pandas, machine learning.
